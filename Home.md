@@ -1,9 +1,8 @@
-TODO: replace logo!
-<img width="100%" src="wiki/assets/b4i-logo.png">
+<img width="100%" src="assets/logo.png">
 
-# The Bootstrap4 Instant Theme for DNN
+# The Bootstrap 4 Instant Theme for DNN 7, 8, 9
 
-This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap4](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called *instant*. 
+This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap4](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called *instant*.
 
 ## What's in the Package
 
