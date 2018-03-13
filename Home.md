@@ -1,4 +1,4 @@
-<img width="100%" src="assets/logo.png">
+<img width="100%" src="assets/logo.svg">
 
 # The Bootstrap 4 Instant Theme for DNN 7, 8, 9
 
