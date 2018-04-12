@@ -10,7 +10,7 @@ We recommend that you place this in your shared `/Portals/_default` area, but yo
 
 ### Option 1: DNN Extension Install
 
-You can install the skin as a DNN-Extension (but you don't have to). The net result is similar, but if you're not into git/npm/bower installs, then this is better. If you're versed with git, I would skip this.
+You can install the skin as a DNN-Extension (but you don't have to). The net result is similar, but if you're not into git/npm, then this is better. If you're versed with git, I would skip this.
 
 1. Download the skin-extension package from the [latest release](https://github.com/2sic/dnn-theme-bootstrap4-instant/releases/latest)
 1. log into your dnn as host-user (so you can install extensions)
@@ -56,13 +56,12 @@ After installing, this is what you should see this in your DNN:
 
 <img width="100%" src="./assets/screenshot-initial-install.png">
 
-## Installing Build Tools (Node, Gulp, Bower)
+## Installing Build Tools (Node, Gulp)
 Customization of the theme is extremely efficient and requires the automation tools which will do this for you. These tools are standard in the open-source development community, but many developers with a DNN or Microsoft background are note yet experienced. So here the brief things you need to know and install.
 
 1. First, install [Node](https://nodejs.org/en/download/) which will also install NPM (the tool-installation-manager) for you.
-2. Using NPM, install [Bower](https://bower.io/), [Gulp](http://gulpjs.com/), and [Sass](http://sass-lang.com/)   by running these commands:  
+2. Using NPM, [Gulp](http://gulpjs.com/), and [Sass](http://sass-lang.com/)   by running these commands:  
    ```
-   npm install --global bower
    npm install --global gulp-cli
    npm install --global gulp
    npm install --global gulp-sass
@@ -70,9 +69,9 @@ Customization of the theme is extremely efficient and requires the automation to
 
 ## Installing Dependencies (raw Bootstrap, etc. )
 
-When you make changes to the variables and styles the system will re-compile all the CSS, and for this it needs dependencies. These are like libraries which are compiled into the result when you make changes. We'll retrieve them using _Bower_ which we just installed before. In the main skin folder, just run: 
+When you make changes to the variables and styles the system will re-compile all the CSS, and for this it needs dependencies. These are like libraries which are compiled into the result when you make changes. We'll retrieve them using _NPM_ which we just installed before. In the main skin folder, just run: 
 ```
-bower install
+npm install
 ```
 
 ## Next Step: Customize
