@@ -21,12 +21,12 @@ This will now watch all your source files and re-build all the CSS whenever you 
 This is the most basic customization you can do, but for cost-sensitive projects it's all you need to do. By simply changing the file `src/_variables.scss`. For example, change the bootstrap-purple to a 2sic-blue by changing: 
 
 ```css
-$brand-primary:         #5C4483 !default;
+$primary:         #5C4483 !default;
 ```
 
 to 
 ```css
-$brand-primary:         #0088F4 !default;
+$primary:         #0088F4 !default;
 ```
 
 Now replace the `images/logo.png` and `images/logo.svg` with your logo files, and everything's done!
