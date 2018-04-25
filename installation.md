@@ -16,7 +16,7 @@ You can install the skin as a DNN-Extension (but you don't have to). The net res
 1. log into your dnn as host-user (so you can install extensions)
 1. go to _either_ **Host** (shared) _or_ **Admin** (this portal only) > **Extensions** > **Install Extension Wizard**
 1. add the skin-package, upload, go through the dialogs...done
-1. the skin package works great with the [invisible container](https://github.com/2sic/dnn-container-invisible) which you should install as well
+1. the skin package works great with the [invisible container](https://github.com/2sic/dnn-container-invisible) which will be installed automatically when you install the theme.
 
 ### Option 2: Quick-Install Using Git Command
 
@@ -42,7 +42,7 @@ You can now use the skin/theme wherever you want.
 
 ## Installing the Perfect Container
 
-Ideally you will install this together with the [Invisible Container](https://github.com/2sic/dnn-container-invisible), as it's perfectly designed to stay out of the way, so your design can excel. 
+Ideally you will install this together with the [Invisible Container](https://github.com/2sic/dnn-container-invisible), as it's perfectly designed to stay out of the way, so your design can excel. If you installed the theme through the DNN extension, this will already be done for you.
 
 ## Configuring a Site to Use this Skin by Default
 
@@ -57,7 +57,7 @@ After installing, this is what you should see this in your DNN:
 <img width="100%" src="./assets/screenshot-initial-install.png">
 
 ## Installing Build Tools (Node, Gulp)
-Customization of the theme is extremely efficient and requires the automation tools which will do this for you. These tools are standard in the open-source development community, but many developers with a DNN or Microsoft background are note yet experienced. So here the brief things you need to know and install.
+Customization of the theme is extremely efficient and requires the automation tools which will do this for you. These tools are standard in the open-source development community, but many developers with a DNN or Microsoft background are not yet experienced. So here the brief things you need to know and install.
 
 1. First, install [Node](https://nodejs.org/en/download/) which will also install NPM (the tool-installation-manager) for you.
 2. Using NPM, [Gulp](http://gulpjs.com/), and [Sass](http://sass-lang.com/)   by running these commands:  
