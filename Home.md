@@ -1,33 +1,42 @@
 <img width="100%" src="assets/logo-1000.png">
 
-# The Bootstrap 4 Instant Theme for DNN 7, 8, 9
+# The Bootstrap Instant Theme 4.10+ for DNN 7, 8, 9
 
-This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap4](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called *instant*.
+_If you are looking for instructions for the older theme v4.0, you can find it [here](./4.0/index)_
+
+This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap 4.4+](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called **instant**.
 
 ## What's in the Package
 
 1. A clean, best-practices, responsive Bootstrap 4 Skin / Theme
 1. ...based on SASS, with a set of variables-files to customize layouts in minutes
+1. Three core layouts (Normal, Wide/Panorama, Box)
+1. Three core menu placements (left, right, centered)
+1. A special Landing-Page Theme
 1. An e-mail encryptor to encrypt mail addresses in the layout
 1. A SEO-title optimizer
 1. An automatic svg/png integration for responsive logos
+1. FavIcon best-practices using [Razor Blade](https://razor-blade.net/)
 1. Layout footer implementing SEO microformats
-1. Bower configuration for all dependencies
-1. Gulp to process the sass into the resulting CSS
+1. NPM for all dependencies and [WebPack](https://webpack.js.org/) to build it all
+
+Plus [various Recipes](https://azing.org/2sxc/l/t8U9NMGu/theme-bootstrap-4-instant) to get you started 🚀
 
 ## Theme Installation
 
-There are three ways to install the initial package
+There are two ways to install the initial package
 
-1. By downloading the _package_ and installing it through the web UI of DNN
-2. By using `git clone` to create a copy of this repository in your _Skins_ folder
-3. By downloading the zip and manually copying it to the _Skins_ folder
-
-You can read more about this under [Installation](installation).
+1. [Install the Theme Package](https://azing.org/2sxc/r/rTuJeTIc) _(recommended)_
+1. [By using _git clone_](https://azing.org/2sxc/r/12xezdJA)
 
 ## Customize and Redesign everything within Minutes
 
-You can now quickly customize and redesign everything within minutes. Check out the instructions on how to [Customize and Redesign](customize-and-redesign) everything. 
+You can now quickly customize and redesign everything within minutes. Here are some instructions:
+
+1. [Prepare your setup with _npm install_](https://azing.org/2sxc/r/eTcidyhx)
+1. [Customize most common things](https://azing.org/2sxc/r/DhNOSiTd)
+1. [Just change the primary color and logo](https://azing.org/2sxc/r/TIvm7V0H)
+1. [Just add custom fonts to the build](https://azing.org/2sxc/r/uH3oAewK)
 
 ## Creating Awesome Designed Content
 
@@ -37,4 +46,4 @@ To get the awesome designed content, install [2sxc](https://github.com/2sic/2sxc
 
 ## Love from Switzerland
 
-Daniel, Raphael & Luca
+Daniel, Aaron, Tom and Raphael
