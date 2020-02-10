@@ -2,7 +2,7 @@
 
 # The Bootstrap Instant Theme 4.10+ for DNN 7, 8, 9
 
-_If you are looking for instructions for the older theme v4.0, you can find it [here](./4.0/index)_
+_If you are looking for instructions for the older theme v4.0, you can find it [here](4.0-index)_
 
 This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap 4.4+](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called **instant**.
 
