@@ -10,20 +10,28 @@ This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn
 
 ## What's in the Package
 
-<img width="48%" src="./assets/4.10/screenshots/Initial Installation of 4.10.jpg">
-<img width="48%" src="./assets/4.10/screenshots/Full version with Nav left.jpg">
+<img width="32%" src="./assets/4.10/screenshots/Initial Installation of 4.10.jpg">
+<img width="32%" src="./assets/4.10/screenshots/Full version with Nav left.jpg">
+<img width="32%" src="./assets/4.10/screenshots/Landing Page.jpg">
 
 1. A clean, best-practices, responsive Bootstrap 4 Skin / Theme
-1. ...based on SASS, with a set of variables-files to customize layouts in minutes
 1. Three core layouts (Normal, Wide/Panorama, Box)
 1. Three core menu placements (left, right, centered)
 1. A special Landing-Page Theme
+
+## Best-Practices Technologies
+
+1. It's based on Bootstrap 4.4 
+1. and SASS, with a set of variables-files to customize layouts in minutes
+1. NPM for all dependencies and [WebPack](https://webpack.js.org/) to build it all
+
+## More Goodies
+
 1. An e-mail encryptor to encrypt mail addresses in the layout
 1. A SEO-title optimizer
 1. An automatic svg/png integration for responsive logos
 1. FavIcon best-practices using [Razor Blade](https://razor-blade.net/)
 1. Layout footer implementing SEO microformats
-1. NPM for all dependencies and [WebPack](https://webpack.js.org/) to build it all
 
 Plus [various Recipes](https://azing.org/2sxc/l/t8U9NMGu/theme-bootstrap-4-instant) to get you started 🚀
 
