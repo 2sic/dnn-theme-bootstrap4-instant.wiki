@@ -10,14 +10,15 @@ This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn
 
 ## What's in the Package
 
-<img width="32%" src="./assets/4.10/screenshots/Initial Installation of 4.10.jpg">
-<img width="32%" src="./assets/4.10/screenshots/Full version with Nav left.jpg">
-<img width="32%" src="./assets/4.10/screenshots/Landing Page.jpg">
-
 1. A clean, best-practices, responsive Bootstrap 4 Skin / Theme
 1. Three core layouts (Normal, Wide/Panorama, Box)
 1. Three core menu placements (left, right, centered)
 1. A special Landing-Page Theme
+
+<img width="100%" src="./assets/4.10/screenshots/Initial Installation of 4.10.jpg">
+
+<img width="100%" src="./assets/4.10/screenshots/Full version with Nav left.jpg">
+<img width="100%" src="./assets/4.10/screenshots/Landing Page.jpg">
 
 ## Best-Practices Technologies
 
