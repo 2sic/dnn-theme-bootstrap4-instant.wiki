@@ -1,12 +1,17 @@
-<img width="100%" src="assets/logo-1000.png">
+<img width="100%" src="assets/4.10/logo-1000.png">
 
-# The Bootstrap Instant Theme 4.10+ for DNN 7, 8, 9
+# The Bootstrap Instant Theme 4.10+ 
+
+## Using Bootstrap 4.4 and compatible with DNN Versions 7, 8, 9
 
 _If you are looking for instructions for the older theme v4.0, you can find it [here](4.0-index)_
 
 This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap 4.4+](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called **instant**.
 
 ## What's in the Package
+
+<img width="48%" src="./assets/4.10/screenshots/Initial Installation of 4.10.jpg">
+<img width="48%" src="./assets/4.10/screenshots/Full version with Nav left.jpg">
 
 1. A clean, best-practices, responsive Bootstrap 4 Skin / Theme
 1. ...based on SASS, with a set of variables-files to customize layouts in minutes
